@@ -15,12 +15,14 @@
 - Bloqueio de anúncios e rastreadores, com exceções por site
 - Meta de memória e suspensão de abas paradas
 - Usuários locais com abas, histórico e logins separados
-- Histórico com pesquisa, divisão de tela e janela privada
+- Nova guia com paisagem, relógio e logo que você posiciona como quiser
+- Janela privada com visual próprio e bloqueio de captura de tela
+- Histórico com pesquisa, zoom por site e divisão de tela
 
 ## Instalar
 
 1. Abra a página de [versões](../../releases) e baixe o instalador da versão mais recente (`Zork-Browser-...-Setup-x64.exe`).
-2. Se já usa o Zork, **reinicie o computador** antes de atualizar. As versões até a 0.4.1 podem continuar rodando escondidas depois de fechadas e impedir a instalação.
+2. Se você usa a versão 0.4.1 ou mais antiga, **reinicie o computador** antes de atualizar. Essas versões podem continuar rodando escondidas depois de fechadas e impedir a instalação. Isso foi corrigido.
 3. Execute o instalador.
 
 **Precisa de:** Windows 11 de 64 bits e do Microsoft Edge WebView2, que já vem no Windows 11. Se ele faltar, baixe no [site da Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
