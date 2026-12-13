@@ -19,15 +19,16 @@
 
 ## Instalar
 
-1. Abra a página de [versões](../../releases) e baixe o `Zork-Browser-0.4.0-Setup-x64.exe`.
-2. Feche o Zork, se já tiver uma versão aberta, e execute o instalador.
+1. Abra a página de [versões](../../releases) e baixe o instalador da versão mais recente (`Zork-Browser-...-Setup-x64.exe`).
+2. Se já usa o Zork, **reinicie o computador** antes de atualizar. As versões até a 0.4.1 podem continuar rodando escondidas depois de fechadas e impedir a instalação.
+3. Execute o instalador.
 
 **Precisa de:** Windows 11 de 64 bits e do Microsoft Edge WebView2, que já vem no Windows 11. Se ele faltar, baixe no [site da Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 **Aviso do Windows:** o instalador ainda não tem assinatura digital, então o Windows pode mostrar um alerta. Baixe somente por esta página e confira o código do arquivo no PowerShell:
 
 ```powershell
-Get-FileHash .\Zork-Browser-0.4.0-Setup-x64.exe
+Get-FileHash .\Zork-Browser-*-Setup-x64.exe
 ```
 
 O resultado deve ser igual ao que está no `SHA256SUMS.txt` da versão.
